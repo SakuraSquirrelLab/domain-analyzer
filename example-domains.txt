@@ -1,0 +1,5 @@
+example.com
+example.org
+example.net
+google.com
+github.com
